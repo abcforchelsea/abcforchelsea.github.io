@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Micah Chelsea Delacruz — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f2;--surface:#fff;--ink:#1f2430;--muted:#5d6475;--line:#e4ddd0;--accent:#8a5a2b;--accent-soft:#f1e6d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171c;--surface:#1d2027;--ink:#eee9e0;--muted:#a3a9b8;--line:#2e323c;--accent:#d9a366;--accent-soft:#2a2620;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15171c;--surface:#1d2027;--ink:#eee9e0;--muted:#a3a9b8;--line:#2e323c;--accent:#d9a366;--accent-soft:#2a2620;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0;line-height:1.15}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:700;color:var(--ink)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px;overflow-x:auto}
+nav ul a{color:var(--muted);white-space:nowrap}
+.hero{padding:96px 0 72px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.hero h1{font-size:clamp(46px,8vw,84px);margin:14px 0 18px}
+.hero p{max-width:620px;color:var(--muted);font-size:18px;margin:0 0 28px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;border:1px solid var(--accent);font-size:14px;font-weight:500;margin-right:10px}
+.btn.fill{background:var(--accent);color:var(--bg)}.btn.fill:hover{text-decoration:none;opacity:.9}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:38px;margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:25px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tag{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tag span{background:var(--accent-soft);color:var(--accent);font-size:12px;padding:3px 10px;border-radius:999px;font-weight:500}
+.meta{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.feature{display:grid;grid-template-columns:1fr;gap:20px;margin-bottom:20px}
+.feature .card{padding:32px}
+.feature h3{font-size:32px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+@media(max-width:760px){.about{grid-template-columns:1fr}.hero{padding:64px 0 48px}}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+footer{padding:48px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+body{counter-reset:s}
+nav{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+nav .logo{letter-spacing:.02em}
+nav ul a{position:relative;padding:4px 0;transition:color .2s}
+nav ul a:hover{color:var(--ink);text-decoration:none}
+nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--accent);transition:width .25s}
+nav ul a:hover::after{width:100%}
+.hero{padding:120px 0 88px;background:radial-gradient(ellipse 70% 80% at 85% 0%,var(--accent-soft),transparent 70%),radial-gradient(ellipse 50% 60% at 0% 100%,var(--accent-soft),transparent 70%)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--accent)}
+.hero h1{font-weight:500;letter-spacing:-.01em;line-height:1.02}
+.hero h1 em{font-style:italic;color:var(--accent);font-weight:500}
+.hero p{font-size:19px;line-height:1.7}
+.btn{padding:13px 28px;letter-spacing:.02em;transition:transform .2s,box-shadow .2s,background .2s;margin-bottom:10px}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px -8px var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:0;margin-top:56px;border-top:1px solid var(--line);padding-top:28px}
+.stats div{padding-right:40px;margin-right:40px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0;margin:0;padding:0}
+.stats b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:42px;font-weight:600;line-height:1;color:var(--accent)}
+.stats span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+section{padding:96px 0}
+section h2{font-size:clamp(38px,5vw,54px);font-weight:500;margin-bottom:14px}
+section h2::before{counter-increment:s;content:"0" counter(s) " \2014";display:block;font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--accent);font-weight:600;margin-bottom:12px}
+.sub{font-size:17px;margin-bottom:44px}
+.card{position:relative;overflow:hidden;border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),transparent)}
+.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 18px 36px -18px rgba(0,0,0,.35)}
+.card h3{font-weight:600}
+.feature .card{padding:40px}
+.feature h3{font-size:36px}
+.card>a{font-weight:500;font-size:14px;margin-top:4px}
+.tag span{border:1px solid var(--line);background:transparent;color:var(--muted)}
+.facts li{padding:16px 0}
+footer{padding:56px 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;letter-spacing:.04em}
+#contact{background:var(--accent-soft)}
+#contact h2{font-size:clamp(44px,6vw,68px)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">M.C. Delacruz</a>
+<ul><li><a href="#about">About</a></li><li><a href="#strengths">Strengths</a></li><li><a href="#projects">Projects</a></li><li><a href="#coursework">Coursework</a></li><li><a href="#creative">Creative</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="eyebrow">Customer Support · Virtual Assistance · Content</div>
+<h1>Micah Chelsea <em>Delacruz</em></h1>
+<p>A Computer Science student who communicates clearly, stays organized, and learns tools fast. I am applying for entry-level customer support and virtual assistant roles, and this portfolio shows the work behind that.</p>
+<a class="btn fill" href="#contact">Contact me</a><a class="btn" href="#projects">View my work</a><a class="btn" href="https://github.com/abcforchelsea">GitHub</a>
+<div class="stats"><div><b>5</b><span>Featured projects</span></div><div><b>BSCS</b><span>Currently studying</span></div><div><b>1</b><span>Year as Public Information Officer</span></div></div>
+</div></header>
+
+<section id="about"><div class="wrap about">
+<div><h2>About</h2>
+<p class="sub" style="max-width:none">I am currently studying Computer Science at the University of Cabuyao, College of Computing Studies. Along the way I worked on full-stack systems with React, Laravel and MySQL, wrote system documentation and defense materials for group case studies, and served for one year as Public Information Officer, managing an organizational Facebook page and its content.</p>
+<p class="sub" style="max-width:none">I am now looking for entry-level roles in customer support (voice or non-voice) and virtual assistance, where I can combine communication, documentation and technical skills with the discipline of balancing school and organizational responsibilities.</p></div>
+<ul class="facts">
+<li><b>Education</b>BS Computer Science, University of Cabuyao (Pamantasan ng Cabuyao) — currently enrolled</li>
+<li><b>Looking for</b>Entry-level BPO and virtual assistant roles</li>
+<li><b>Tools</b>VS Code, Git, GitHub, Docker, npm</li>
+</ul></div></section>
+
+<section id="strengths"><div class="wrap">
+<h2>What I bring to a team</h2>
+<p class="sub">Skills I have built through school, organization work and freelance tasks.</p>
+<div class="grid">
+<article class="card"><h3>Clear communication</h3><p>A year as Public Information Officer writing announcements and posts, plus academic presentations and defenses, in English and Taglish.</p></article>
+<article class="card"><h3>Organized and reliable</h3><p>Group projects run on Scrum, documented from planning to final paper, delivered while balancing school and organization duties.</p></article>
+<article class="card"><h3>Quick with tools</h3><p>Comfortable with Word, Excel, PowerPoint, photo and video editing, and a technical background that helps me learn new systems fast.</p></article>
+<article class="card"><h3>Online work experience</h3><p>Freelance graphic design, social media handling and basic online tasks, done remotely and independently.</p></article>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Featured projects</h2>
+<p class="sub">Group case studies and laboratory projects built for my Applications Development (CCS112) coursework.</p>
+<div class="feature">
+<article class="card"><div class="meta">CCS112 · Case Study</div><h3>WalangBrownout Appliances — Inventory Management System</h3>
+<p>A group case study built on the mandatory React, Laravel and MySQL stack. I owned the inventory module (product and batch management) and built a role-based React frontend for Warehouse Staff, System Admin, Purchasing Manager and Inventory Clerk. I also produced architecture diagrams, a Docker Compose setup (MySQL, Laravel, React/Vite), HTML prototypes, and the defense materials: presentation scripts and a Q&amp;A guide in Taglish.</p>
+<div class="tag"><span>React</span><span>Laravel</span><span>MySQL</span><span>Docker</span><span>Scrum</span></div>
+<a href="https://github.com/JosephineMayeDelaCruz/CaseStudy_WalangBrownout.git">View repository →</a></article>
+<article class="card"><div class="meta">CCS112 · Final Paper &amp; Prototype</div><h3>Horizon Academy — School Management Web System</h3>
+<p>A web system that tackles physical enrollment queues, the clearance process, grade viewing and document requests, with modules for the Student Portal, Registrar, Cashier, Department, Admin and Document Requests. My part was the cashier and faculty features. The paper covers the SDLC plan, UI/UX wireframes, a testing plan (unit to security) and an ethical and legal evaluation.</p>
+<div class="tag"><span>Web system</span><span>SDLC</span><span>UI/UX</span><span>Testing plan</span><span>Ethics</span></div>
+<a href="https://github.com/JosephineMayeDelaCruz/HorizonAcademy.git">View repository →</a></article>
+</div>
+<div class="grid">
+<article class="card"><div class="meta">CCS112 · Midterm Lab</div><h3>BookManager</h3><p>A book management app with a React/Vite frontend and a Laravel 12 API backed by MySQL.</p><div class="tag"><span>React</span><span>Vite</span><span>Laravel 12</span><span>MySQL</span></div><a href="https://github.com/abcforchelsea/BookManager.git">View repository →</a></article>
+<article class="card"><div class="meta">CCS112 · Project</div><h3>Student Loan &amp; Payment Management</h3><p>A system for tracking student loans and payments, built with Node.js, Express and EJS, and explored with a PHP single-page architecture.</p><div class="tag"><span>Node.js</span><span>Express</span><span>EJS</span><span>PHP</span></div></article>
+<article class="card"><div class="meta">CCS112 · Labs 1 &amp; 2</div><h3>React Student Directory</h3><p>A student directory built with React and Vite, version-controlled and deployed through GitHub.</p><div class="tag"><span>React</span><span>Vite</span><span>GitHub</span></div></article>
+</div></div></section>
+
+<section id="coursework"><div class="wrap">
+<h2>Coursework</h2>
+<p class="sub">Programming, game design and research work from my other subjects.</p>
+<div class="grid">
+<article class="card"><div class="meta">CSP108 · Programming Languages</div><h3>Lexical Analyzer &amp; Grocery Checkout</h3><p>A C# lexical analyzer, plus an object-oriented grocery checkout system in Java and C#, written in both 3-class and 7-class designs.</p><div class="tag"><span>C#</span><span>Java</span><span>OOP</span></div></article>
+<article class="card"><div class="meta">Lab Activity</div><h3>Recursive Factorial in Python</h3><p>A recursive factorial program with input validation, structured with abstraction, encapsulation, inheritance and classes.</p><div class="tag"><span>Python</span><span>OOP</span><span>Recursion</span></div></article>
+<article class="card"><div class="meta">CSEG1 · Game Concepts</div><h3>“PNC Time Saga” Game Concept</h3><p>A story-driven game concept built around player decisions, with a hero and villain revenge-arc branch. Also includes Bartle’s Taxonomy lab reports and game design analyses.</p><div class="tag"><span>Game design</span><span>Narrative</span><span>Playtesting</span></div></article>
+<article class="card"><div class="meta">CCS106 · Research</div><h3>Philippine Cybercrime Law Analysis</h3><p>A current event analysis of Philippine cybercrime legislation and its effect on everyday users.</p><div class="tag"><span>Research</span><span>Writing</span></div></article>
+<article class="card"><div class="meta">Study Materials</div><h3>Reviewers &amp; Practice Sets</h3><p>Formatted reviewers with 70-item practice sets on Data Privacy (DPA 2012), game balance and playtesting, REST APIs and cloud deployment, and Environmental Science.</p><div class="tag"><span>Documentation</span><span>Word</span><span>Quiz design</span></div></article>
+</div></div></section>
+
+<section id="creative"><div class="wrap">
+<h2>Creative &amp; freelance</h2>
+<p class="sub">Work beyond code: content, design and online support.</p>
+<div class="grid">
+<article class="card"><div class="meta">1 year · Leadership</div><h3>Public Information Officer</h3><p>Managed the ACSS organizational Facebook page for a full year, handling announcements, posts and public communication for the organization.</p><div class="tag"><span>Page management</span><span>Public relations</span><span>Content planning</span></div><a href="https://www.facebook.com/ACSS.PNC">Visit the page →</a></article>
+<article class="card"><h3>Social media content</h3><p>Wrote captions and information posts for school organizations, turning announcements into clear, engaging posts.</p></article>
+<article class="card"><h3>Graphic design &amp; social media handling</h3><p>Freelance graphic design, social media handling as an agent, and basic online tasks.</p></article>
+<article class="card"><h3>Reports &amp; presentations</h3><p>Group reports, project documentation and academic presentations delivered throughout my studies.</p></article>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Development</h3><div class="tag"><span>React</span><span>Vite</span><span>Laravel</span><span>Node.js</span><span>Express</span><span>MySQL</span><span>Python</span><span>Java</span><span>C#</span><span>PHP</span><span>Docker</span><span>Git &amp; GitHub</span></div></div>
+<div class="card"><h3>Office &amp; productivity</h3><div class="tag"><span>Microsoft Word</span><span>Excel</span><span>PowerPoint</span><span>Documentation</span><span>Data entry</span></div></div>
+<div class="card"><h3>Creative</h3><div class="tag"><span>Graphic design</span><span>Photo editing</span><span>Video editing</span><span>Social media</span><span>Copywriting</span></div></div>
+<div class="card"><h3>Communication</h3><div class="tag"><span>English</span><span>Taglish</span><span>Presentations</span><span>Teamwork</span></div></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Let’s connect</h2>
+<p class="sub">Open to entry-level BPO and virtual assistant opportunities, and to collaboration on web projects.</p>
+<a class="btn fill" href="mailto:chelseadelacruz969@gmail.com">chelseadelacruz969@gmail.com</a><a class="btn" href="tel:+639916319488">09916319488</a><a class="btn" href="https://github.com/abcforchelsea">github.com/abcforchelsea</a>
+</div></section>
+
+<footer>© <span id="y">2026</span> Micah Chelsea Delacruz</footer>
+</body>
+</html>
+
